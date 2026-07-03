@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><base target="_top"></head>
+<body style="font-family:Arial;padding:14px;">
+<h2>AI Apps Script Code Reviewer</h2>
+<textarea id="code" style="width:100%;height:240px;" placeholder="Paste Apps Script code here..."></textarea>
+<button onclick="review()">Review Code</button>
+<pre id="output" style="white-space:pre-wrap;margin-top:12px;"></pre>
+<script>
+function review(){
+ document.getElementById("output").textContent = "Reviewing...";
+ google.script.run.withSuccessHandler(function(res){
+   document.getElementById("output").textContent = res;
+ }).reviewCode(document.getElementById("code").value);
+}
+</script>
+</body>
+</html>
