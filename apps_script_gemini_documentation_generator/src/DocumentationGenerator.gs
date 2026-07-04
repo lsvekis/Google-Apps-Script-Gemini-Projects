@@ -1,0 +1,1 @@
+function generateDocumentation(c){return c;}

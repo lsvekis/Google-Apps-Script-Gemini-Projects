@@ -1,0 +1,1 @@
+function createDocumentation_(d){return 'ok';}
