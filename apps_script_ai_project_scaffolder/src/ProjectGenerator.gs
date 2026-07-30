@@ -1,0 +1,1 @@
+function generateProject(p){return p;}

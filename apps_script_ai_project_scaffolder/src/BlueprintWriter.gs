@@ -1,0 +1,1 @@
+function createBlueprint(p){return 'ok';}
