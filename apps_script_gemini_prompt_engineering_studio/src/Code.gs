@@ -1,0 +1,2 @@
+function onOpen(){SpreadsheetApp.getUi().createMenu("AI Tools").addItem("Prompt Engineering Studio","showPromptStudio").addToUi();}
+function showPromptStudio(){SpreadsheetApp.getUi().showSidebar(HtmlService.createHtmlOutputFromFile("Sidebar").setTitle("Prompt Engineering Studio"));}

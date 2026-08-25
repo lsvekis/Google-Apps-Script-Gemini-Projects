@@ -1,0 +1,1 @@
+function testPrompt(prompt,data){if(!prompt)throw new Error("No prompt provided.");return callGemini(prompt+"\n\nTEST DATA:\n"+(data||"No test data."),"");}

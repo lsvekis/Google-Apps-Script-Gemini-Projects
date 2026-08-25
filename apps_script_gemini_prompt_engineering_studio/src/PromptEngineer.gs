@@ -1,0 +1,1 @@
+function improvePrompt(p){if(!p||!p.trim())throw new Error("Enter a prompt first.");const q=`You are an expert prompt engineer. Improve the following request. Return JSON only with keys role, objective, context, constraints, outputFormat, improvedPrompt. Do not execute the request.\n\nROUGH PROMPT:\n${p}`;return JSON.parse(cleanJsonResponse_(callGemini(q,"")));}

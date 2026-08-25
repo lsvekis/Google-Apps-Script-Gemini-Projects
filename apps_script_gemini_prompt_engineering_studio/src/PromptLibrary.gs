@@ -1,0 +1,1 @@
+function savePrompt(name,original,improved){const ss=SpreadsheetApp.getActive();let s=ss.getSheetByName("Prompt Library");if(!s){s=ss.insertSheet("Prompt Library");s.appendRow(["Name","Original Prompt","Improved Prompt","Created"]);}s.appendRow([name,original,improved,new Date()]);return "Prompt saved.";}

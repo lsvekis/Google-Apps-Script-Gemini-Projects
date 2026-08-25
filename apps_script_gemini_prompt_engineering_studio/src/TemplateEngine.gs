@@ -1,0 +1,1 @@
+function renderPrompt_(template,variables){let r=String(template||"");Object.keys(variables||{}).forEach(k=>r=r.split("{{"+k+"}}").join(String(variables[k])));return r;}
